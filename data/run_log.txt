@@ -1,45 +1,47 @@
-== pipeline run 2026-11-23T22:48:34Z ==
-OK  Neutral (score +0)  net liquidity $5.825T (+0.57% / 13w)  ->  /home/runner/work/MacroScanner/MacroScanner/data/liquidity.json
+== pipeline run 2026-12-01T00:13:21Z ==
+OK  Neutral (score +0)  net liquidity $5.830T (+0.87% / 13w)  ->  /home/runner/work/MacroScanner/MacroScanner/data/liquidity.json
 Screening 515 tickers via Yahoo Finance...
-  crumb obtained: O/MPutEX...
-  100/515 done, 58 passing PEG gate
-  200/515 done, 105 passing PEG gate
+  crumb obtained: FW4DCehS...
+  100/515 done, 37 passing PEG gate
+  300/515 done, 102 passing PEG gate
+  400/515 done, 136 passing PEG gate
+  500/515 done, 179 passing PEG gate
 OK  30 GARP candidates -> /home/runner/work/MacroScanner/MacroScanner/data/screen.json
 Fetching Damodaran datasets...
   Loaded 94 Damodaran industries
-  CAND-01 (Industrials ) health=strong   pe_vs_ind=1.47x  peg_vs_ind=4.44x  roe_vs_ind=2.21x
-  CAND-02 (Materials   ) health=strong   pe_vs_ind=2.88x  peg_vs_ind=3.31x  roe_vs_ind=3.00x
-  CAND-03 (Information ) health=strong   pe_vs_ind=3.02x  peg_vs_ind=3.55x  roe_vs_ind=2.42x
-  CAND-04 (Communicatio) health=strong   pe_vs_ind=1.52x  peg_vs_ind=7.28x  roe_vs_ind=1.55x
-  CAND-05 (Health Care ) health=inline   pe_vs_ind=1.09x  peg_vs_ind=1.56x  roe_vs_ind=0.88x
-  CAND-06 (Health Care ) health=strong   pe_vs_ind=2.30x  peg_vs_ind=1.43x  roe_vs_ind=0.91x
-  CAND-07 (Information ) health=strong   pe_vs_ind=1.03x  peg_vs_ind=1.62x  roe_vs_ind=3.57x
-  CAND-08 (Information ) health=strong   pe_vs_ind=1.96x  peg_vs_ind=1.62x  roe_vs_ind=0.96x
-  CAND-09 (Health Care ) health=strong   pe_vs_ind=2.19x  peg_vs_ind=1.27x  roe_vs_ind=1.62x
-  CAND-10 (Health Care ) health=strong   pe_vs_ind=1.91x  peg_vs_ind=1.27x  roe_vs_ind=1.39x
-  CAND-11 (Industrials ) health=strong   pe_vs_ind=1.17x  peg_vs_ind=1.29x  roe_vs_ind=0.83x
-  CAND-12 (Industrials ) health=strong   pe_vs_ind=0.97x  peg_vs_ind=1.27x  roe_vs_ind=2.01x
-  CAND-13 (Materials   ) health=strong   pe_vs_ind=0.81x  peg_vs_ind=1.13x  roe_vs_ind=1.48x
-  CAND-14 (Industrials ) health=weak     pe_vs_ind=0.78x  peg_vs_ind=1.23x  roe_vs_ind=0.66x
-  CAND-15 (Information ) health=strong   pe_vs_ind=1.47x  peg_vs_ind=1.29x  roe_vs_ind=1.34x
-  CAND-16 (Information ) health=strong   pe_vs_ind=0.88x  peg_vs_ind=1.27x  roe_vs_ind=5.98x
-  CAND-17 (Information ) health=inline   pe_vs_ind=0.97x  peg_vs_ind=14.20x  roe_vs_ind=0.35x
-  CAND-18 (Information ) health=strong   pe_vs_ind=2.13x  peg_vs_ind=12.30x  roe_vs_ind=4.59x
-  CAND-19 (Information ) health=strong   pe_vs_ind=3.97x  peg_vs_ind=11.53x  roe_vs_ind=3.45x
-  CAND-20 (Information ) health=inline   pe_vs_ind=0.82x  peg_vs_ind=10.86x  roe_vs_ind=0.49x
-  CAND-21 (Health Care ) health=strong   pe_vs_ind=5.14x  peg_vs_ind=8.43x  roe_vs_ind=0.88x
-  CAND-22 (Financials  ) health=strong   pe_vs_ind=3.21x  peg_vs_ind=4.92x  roe_vs_ind=1.59x
-  CAND-23 (Industrials ) health=strong   pe_vs_ind=1.25x  peg_vs_ind=8.44x  roe_vs_ind=0.76x
-  CAND-24 (Industrials ) health=strong   pe_vs_ind=1.65x  peg_vs_ind=8.04x  roe_vs_ind=0.86x
-  CAND-25 (Information ) health=strong   pe_vs_ind=4.44x  peg_vs_ind=7.38x  roe_vs_ind=0.73x
-  CAND-26 (Information ) health=strong   pe_vs_ind=1.38x  peg_vs_ind=7.10x  roe_vs_ind=10.14x
-  CAND-27 (Information ) health=strong   pe_vs_ind=0.94x  peg_vs_ind=6.15x  roe_vs_ind=1.73x
-  CAND-28 (Industrials ) health=strong   pe_vs_ind=1.11x  peg_vs_ind=5.28x  roe_vs_ind=3.19x
-  CAND-29 (Information ) health=strong   pe_vs_ind=1.41x  peg_vs_ind=5.43x  roe_vs_ind=1.67x
-  CAND-30 (Information ) health=strong   pe_vs_ind=3.59x  peg_vs_ind=4.99x  roe_vs_ind=5.07x
-  CONCENTRATION ALERT: ['Information Technology=14', 'Industrials=7', 'Health Care=5']
-OK  26/30 strong vs industry -> /home/runner/work/MacroScanner/MacroScanner/data/health.json
-Fetching data since 2016-08-03...
+  CAND-01 (Materials   ) health=strong   pe_vs_ind=2.82x  peg_vs_ind=11.10x  roe_vs_ind=3.00x
+  CAND-02 (Industrials ) health=strong   pe_vs_ind=1.47x  peg_vs_ind=3.67x  roe_vs_ind=2.21x
+  CAND-03 (Health Care ) health=strong   pe_vs_ind=1.85x  peg_vs_ind=2.76x  roe_vs_ind=1.39x
+  CAND-04 (Information ) health=strong   pe_vs_ind=1.98x  peg_vs_ind=2.46x  roe_vs_ind=0.52x
+  CAND-05 (Communicatio) health=strong   pe_vs_ind=1.46x  peg_vs_ind=6.21x  roe_vs_ind=1.55x
+  CAND-06 (Health Care ) health=strong   pe_vs_ind=2.17x  peg_vs_ind=1.88x  roe_vs_ind=1.62x
+  CAND-07 (Information ) health=strong   pe_vs_ind=0.80x  peg_vs_ind=1.50x  roe_vs_ind=5.98x
+  CAND-08 (Industrials ) health=weak     pe_vs_ind=0.78x  peg_vs_ind=1.29x  roe_vs_ind=0.66x
+  CAND-09 (Industrials ) health=strong   pe_vs_ind=0.97x  peg_vs_ind=1.24x  roe_vs_ind=2.01x
+  CAND-10 (Industrials ) health=inline   pe_vs_ind=0.85x  peg_vs_ind=1.19x  roe_vs_ind=0.70x
+  CAND-11 (Consumer Dis) health=strong   pe_vs_ind=1.22x  peg_vs_ind=3.03x  roe_vs_ind=2.22x
+  CAND-12 (Energy      ) health=strong   pe_vs_ind=2.71x  peg_vs_ind=120.69x  roe_vs_ind=1.28x
+  CAND-13 (Industrials ) health=strong   pe_vs_ind=1.36x  peg_vs_ind=42.20x  roe_vs_ind=5.06x
+  CAND-14 (Financials  ) health=strong   pe_vs_ind=3.13x  peg_vs_ind=18.70x  roe_vs_ind=1.59x
+  CAND-15 (Information ) health=strong   pe_vs_ind=7.70x  peg_vs_ind=30.76x  roe_vs_ind=1.27x
+  CAND-16 (Energy      ) health=strong   pe_vs_ind=1.66x  peg_vs_ind=51.73x  roe_vs_ind=1.16x
+  CAND-17 (Information ) health=strong   pe_vs_ind=4.38x  peg_vs_ind=16.78x  roe_vs_ind=3.45x
+  CAND-18 (Information ) health=strong   pe_vs_ind=2.31x  peg_vs_ind=10.86x  roe_vs_ind=4.59x
+  CAND-19 (Information ) health=strong   pe_vs_ind=3.56x  peg_vs_ind=8.39x  roe_vs_ind=5.07x
+  CAND-20 (Energy      ) health=strong   pe_vs_ind=2.68x  peg_vs_ind=15.74x  roe_vs_ind=2.93x
+  CAND-21 (Health Care ) health=strong   pe_vs_ind=2.12x  peg_vs_ind=6.96x  roe_vs_ind=1.77x
+  CAND-22 (Information ) health=strong   pe_vs_ind=4.44x  peg_vs_ind=7.10x  roe_vs_ind=0.73x
+  CAND-23 (Consumer Dis) health=strong   pe_vs_ind=1.52x  peg_vs_ind=16.89x  roe_vs_ind=1.99x
+  CAND-24 (Energy      ) health=strong   pe_vs_ind=1.24x  peg_vs_ind=12.07x  roe_vs_ind=1.36x
+  CAND-25 (Consumer Dis) health=strong   pe_vs_ind=2.03x  peg_vs_ind=14.16x  roe_vs_ind=3.70x
+  CAND-26 (Information ) health=inline   pe_vs_ind=1.04x  peg_vs_ind=5.95x  roe_vs_ind=0.64x
+  CAND-27 (Energy      ) health=strong   pe_vs_ind=2.64x  peg_vs_ind=11.32x  roe_vs_ind=3.50x
+  CAND-28 (Industrials ) health=strong   pe_vs_ind=1.11x  peg_vs_ind=4.44x  roe_vs_ind=3.19x
+  CAND-29 (Energy      ) health=strong   pe_vs_ind=2.08x  peg_vs_ind=9.28x  roe_vs_ind=2.27x
+  CAND-30 (Materials   ) health=strong   pe_vs_ind=1.94x  peg_vs_ind=3.79x  roe_vs_ind=2.65x
+  CONCENTRATION ALERT: ['Information Technology=8', 'Industrials=6', 'Energy=6', 'Health Care=3', 'Consumer Discretionary=3']
+OK  27/30 strong vs industry -> /home/runner/work/MacroScanner/MacroScanner/data/health.json
+Fetching data since 2016-08-10...
 OK generated 520 backtest weeks -> /home/runner/work/MacroScanner/MacroScanner/data/backtest.json
 WARN: ANTHROPIC_API_KEY not set. Skipping automated brief generation.
 WARN: TELEGRAM_BOT_TOKEN or TELEGRAM_CHAT_ID not set. Skipping push.

@@ -1,33 +1,16 @@
 {
- "generated_utc": "2026-11-23T22:51:47+00:00",
+ "generated_utc": "2026-12-01T00:16:34+00:00",
  "damodaran_url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/data.html",
  "note": "vs-industry ratios >1.0 = candidate beats industry benchmark; <1.0 = lags peers. Damodaran data is updated annually each January.",
  "candidates": [
   {
    "anon": "CAND-01",
-   "ticker": "EME",
-   "sector": "Industrials",
-   "health": "strong",
-   "scores": {
-    "pe_vs_ind": 1.47,
-    "peg_vs_ind": 4.44,
-    "roe_vs_ind": 2.21
-   },
-   "benchmark": {
-    "forward_pe": 27.652,
-    "peg": 1.688,
-    "roe": 0.184,
-    "net_margin": 0.074
-   }
-  },
-  {
-   "anon": "CAND-02",
    "ticker": "CF",
    "sector": "Materials",
    "health": "strong",
    "scores": {
-    "pe_vs_ind": 2.88,
-    "peg_vs_ind": 3.31,
+    "pe_vs_ind": 2.82,
+    "peg_vs_ind": 11.1,
     "roe_vs_ind": 3.0
    },
    "benchmark": {
@@ -38,132 +21,30 @@
    }
   },
   {
+   "anon": "CAND-02",
+   "ticker": "EME",
+   "sector": "Industrials",
+   "health": "strong",
+   "scores": {
+    "pe_vs_ind": 1.47,
+    "peg_vs_ind": 3.67,
+    "roe_vs_ind": 2.21
+   },
+   "benchmark": {
+    "forward_pe": 27.652,
+    "peg": 1.688,
+    "roe": 0.184,
+    "net_margin": 0.074
+   }
+  },
+  {
    "anon": "CAND-03",
-   "ticker": "ADBE",
-   "sector": "Information Technology",
-   "health": "strong",
-   "scores": {
-    "pe_vs_ind": 3.02,
-    "peg_vs_ind": 3.55,
-    "roe_vs_ind": 2.42
-   },
-   "benchmark": {
-    "forward_pe": 37.708,
-    "peg": 1.846,
-    "roe": 0.256,
-    "net_margin": 0.197
-   }
-  },
-  {
-   "anon": "CAND-04",
-   "ticker": "SE",
-   "sector": "Communication Services",
-   "health": "strong",
-   "scores": {
-    "pe_vs_ind": 1.52,
-    "peg_vs_ind": 7.28,
-    "roe_vs_ind": 1.55
-   },
-   "benchmark": {
-    "forward_pe": 35.867,
-    "peg": 4.658,
-    "roe": 0.098,
-    "net_margin": 0.067
-   }
-  },
-  {
-   "anon": "CAND-05",
-   "ticker": "VEEV",
-   "sector": "Health Care",
-   "health": "inline",
-   "scores": {
-    "pe_vs_ind": 1.09,
-    "peg_vs_ind": 1.56,
-    "roe_vs_ind": 0.88
-   },
-   "benchmark": {
-    "forward_pe": 47.801,
-    "peg": 1.602,
-    "roe": 0.163,
-    "net_margin": 0.108
-   }
-  },
-  {
-   "anon": "CAND-06",
-   "ticker": "REGN",
-   "sector": "Health Care",
-   "health": "strong",
-   "scores": {
-    "pe_vs_ind": 2.3,
-    "peg_vs_ind": 1.43,
-    "roe_vs_ind": 0.91
-   },
-   "benchmark": {
-    "forward_pe": 47.801,
-    "peg": 1.602,
-    "roe": 0.163,
-    "net_margin": 0.108
-   }
-  },
-  {
-   "anon": "CAND-07",
-   "ticker": "KLAC",
-   "sector": "Information Technology",
-   "health": "strong",
-   "scores": {
-    "pe_vs_ind": 1.03,
-    "peg_vs_ind": 1.62,
-    "roe_vs_ind": 3.57
-   },
-   "benchmark": {
-    "forward_pe": 37.708,
-    "peg": 1.846,
-    "roe": 0.256,
-    "net_margin": 0.197
-   }
-  },
-  {
-   "anon": "CAND-08",
-   "ticker": "TEL",
-   "sector": "Information Technology",
-   "health": "strong",
-   "scores": {
-    "pe_vs_ind": 1.96,
-    "peg_vs_ind": 1.62,
-    "roe_vs_ind": 0.96
-   },
-   "benchmark": {
-    "forward_pe": 37.708,
-    "peg": 1.846,
-    "roe": 0.256,
-    "net_margin": 0.197
-   }
-  },
-  {
-   "anon": "CAND-09",
-   "ticker": "RMD",
-   "sector": "Health Care",
-   "health": "strong",
-   "scores": {
-    "pe_vs_ind": 2.19,
-    "peg_vs_ind": 1.27,
-    "roe_vs_ind": 1.62
-   },
-   "benchmark": {
-    "forward_pe": 47.801,
-    "peg": 1.602,
-    "roe": 0.163,
-    "net_margin": 0.108
-   }
-  },
-  {
-   "anon": "CAND-10",
    "ticker": "AZN",
    "sector": "Health Care",
    "health": "strong",
    "scores": {
-    "pe_vs_ind": 1.91,
-    "peg_vs_ind": 1.27,
+    "pe_vs_ind": 1.85,
+    "peg_vs_ind": 2.76,
     "roe_vs_ind": 1.39
    },
    "benchmark": {
@@ -174,82 +55,14 @@
    }
   },
   {
-   "anon": "CAND-11",
-   "ticker": "DOV",
-   "sector": "Industrials",
-   "health": "strong",
-   "scores": {
-    "pe_vs_ind": 1.17,
-    "peg_vs_ind": 1.29,
-    "roe_vs_ind": 0.83
-   },
-   "benchmark": {
-    "forward_pe": 27.652,
-    "peg": 1.688,
-    "roe": 0.184,
-    "net_margin": 0.074
-   }
-  },
-  {
-   "anon": "CAND-12",
-   "ticker": "TT",
-   "sector": "Industrials",
-   "health": "strong",
-   "scores": {
-    "pe_vs_ind": 0.97,
-    "peg_vs_ind": 1.27,
-    "roe_vs_ind": 2.01
-   },
-   "benchmark": {
-    "forward_pe": 27.652,
-    "peg": 1.688,
-    "roe": 0.184,
-    "net_margin": 0.074
-   }
-  },
-  {
-   "anon": "CAND-13",
-   "ticker": "PKG",
-   "sector": "Materials",
-   "health": "strong",
-   "scores": {
-    "pe_vs_ind": 0.81,
-    "peg_vs_ind": 1.13,
-    "roe_vs_ind": 1.48
-   },
-   "benchmark": {
-    "forward_pe": 23.648,
-    "peg": 1.553,
-    "roe": 0.103,
-    "net_margin": 0.063
-   }
-  },
-  {
-   "anon": "CAND-14",
-   "ticker": "WAB",
-   "sector": "Industrials",
-   "health": "weak",
-   "scores": {
-    "pe_vs_ind": 0.78,
-    "peg_vs_ind": 1.23,
-    "roe_vs_ind": 0.66
-   },
-   "benchmark": {
-    "forward_pe": 27.652,
-    "peg": 1.688,
-    "roe": 0.184,
-    "net_margin": 0.074
-   }
-  },
-  {
-   "anon": "CAND-15",
-   "ticker": "MSFT",
+   "anon": "CAND-04",
+   "ticker": "ROP",
    "sector": "Information Technology",
    "health": "strong",
    "scores": {
-    "pe_vs_ind": 1.47,
-    "peg_vs_ind": 1.29,
-    "roe_vs_ind": 1.34
+    "pe_vs_ind": 1.98,
+    "peg_vs_ind": 2.46,
+    "roe_vs_ind": 0.52
    },
    "benchmark": {
     "forward_pe": 37.708,
@@ -259,13 +72,47 @@
    }
   },
   {
-   "anon": "CAND-16",
+   "anon": "CAND-05",
+   "ticker": "SE",
+   "sector": "Communication Services",
+   "health": "strong",
+   "scores": {
+    "pe_vs_ind": 1.46,
+    "peg_vs_ind": 6.21,
+    "roe_vs_ind": 1.55
+   },
+   "benchmark": {
+    "forward_pe": 35.867,
+    "peg": 4.658,
+    "roe": 0.098,
+    "net_margin": 0.067
+   }
+  },
+  {
+   "anon": "CAND-06",
+   "ticker": "RMD",
+   "sector": "Health Care",
+   "health": "strong",
+   "scores": {
+    "pe_vs_ind": 2.17,
+    "peg_vs_ind": 1.88,
+    "roe_vs_ind": 1.62
+   },
+   "benchmark": {
+    "forward_pe": 47.801,
+    "peg": 1.602,
+    "roe": 0.163,
+    "net_margin": 0.108
+   }
+  },
+  {
+   "anon": "CAND-07",
    "ticker": "FTNT",
    "sector": "Information Technology",
    "health": "strong",
    "scores": {
-    "pe_vs_ind": 0.88,
-    "peg_vs_ind": 1.27,
+    "pe_vs_ind": 0.8,
+    "peg_vs_ind": 1.5,
     "roe_vs_ind": 5.98
    },
    "benchmark": {
@@ -276,14 +123,167 @@
    }
   },
   {
-   "anon": "CAND-17",
-   "ticker": "ON",
-   "sector": "Information Technology",
-   "health": "inline",
+   "anon": "CAND-08",
+   "ticker": "WAB",
+   "sector": "Industrials",
+   "health": "weak",
+   "scores": {
+    "pe_vs_ind": 0.78,
+    "peg_vs_ind": 1.29,
+    "roe_vs_ind": 0.66
+   },
+   "benchmark": {
+    "forward_pe": 27.652,
+    "peg": 1.688,
+    "roe": 0.184,
+    "net_margin": 0.074
+   }
+  },
+  {
+   "anon": "CAND-09",
+   "ticker": "TT",
+   "sector": "Industrials",
+   "health": "strong",
    "scores": {
     "pe_vs_ind": 0.97,
-    "peg_vs_ind": 14.2,
-    "roe_vs_ind": 0.35
+    "peg_vs_ind": 1.24,
+    "roe_vs_ind": 2.01
+   },
+   "benchmark": {
+    "forward_pe": 27.652,
+    "peg": 1.688,
+    "roe": 0.184,
+    "net_margin": 0.074
+   }
+  },
+  {
+   "anon": "CAND-10",
+   "ticker": "RTX",
+   "sector": "Industrials",
+   "health": "inline",
+   "scores": {
+    "pe_vs_ind": 0.85,
+    "peg_vs_ind": 1.19,
+    "roe_vs_ind": 0.7
+   },
+   "benchmark": {
+    "forward_pe": 27.652,
+    "peg": 1.688,
+    "roe": 0.184,
+    "net_margin": 0.074
+   }
+  },
+  {
+   "anon": "CAND-11",
+   "ticker": "ULTA",
+   "sector": "Consumer Discretionary",
+   "health": "strong",
+   "scores": {
+    "pe_vs_ind": 1.22,
+    "peg_vs_ind": 3.03,
+    "roe_vs_ind": 2.22
+   },
+   "benchmark": {
+    "forward_pe": 28.968,
+    "peg": 4.391,
+    "roe": 0.208,
+    "net_margin": 0.062
+   }
+  },
+  {
+   "anon": "CAND-12",
+   "ticker": "EXE",
+   "sector": "Energy",
+   "health": "strong",
+   "scores": {
+    "pe_vs_ind": 2.71,
+    "peg_vs_ind": 120.69,
+    "roe_vs_ind": 1.28
+   },
+   "benchmark": {
+    "forward_pe": 20.362,
+    "peg": 3.621,
+    "roe": 0.114,
+    "net_margin": 0.099
+   }
+  },
+  {
+   "anon": "CAND-13",
+   "ticker": "GEV",
+   "sector": "Industrials",
+   "health": "strong",
+   "scores": {
+    "pe_vs_ind": 1.36,
+    "peg_vs_ind": 42.2,
+    "roe_vs_ind": 5.06
+   },
+   "benchmark": {
+    "forward_pe": 27.652,
+    "peg": 1.688,
+    "roe": 0.184,
+    "net_margin": 0.074
+   }
+  },
+  {
+   "anon": "CAND-14",
+   "ticker": "FIS",
+   "sector": "Financials",
+   "health": "strong",
+   "scores": {
+    "pe_vs_ind": 3.13,
+    "peg_vs_ind": 18.7,
+    "roe_vs_ind": 1.59
+   },
+   "benchmark": {
+    "forward_pe": 12.825,
+    "peg": 0.935,
+    "roe": 0.145,
+    "net_margin": 0.255
+   }
+  },
+  {
+   "anon": "CAND-15",
+   "ticker": "SMCI",
+   "sector": "Information Technology",
+   "health": "strong",
+   "scores": {
+    "pe_vs_ind": 7.7,
+    "peg_vs_ind": 30.76,
+    "roe_vs_ind": 1.27
+   },
+   "benchmark": {
+    "forward_pe": 37.708,
+    "peg": 1.846,
+    "roe": 0.256,
+    "net_margin": 0.197
+   }
+  },
+  {
+   "anon": "CAND-16",
+   "ticker": "OXY",
+   "sector": "Energy",
+   "health": "strong",
+   "scores": {
+    "pe_vs_ind": 1.66,
+    "peg_vs_ind": 51.73,
+    "roe_vs_ind": 1.16
+   },
+   "benchmark": {
+    "forward_pe": 20.362,
+    "peg": 3.621,
+    "roe": 0.114,
+    "net_margin": 0.099
+   }
+  },
+  {
+   "anon": "CAND-17",
+   "ticker": "MU",
+   "sector": "Information Technology",
+   "health": "strong",
+   "scores": {
+    "pe_vs_ind": 4.38,
+    "peg_vs_ind": 16.78,
+    "roe_vs_ind": 3.45
    },
    "benchmark": {
     "forward_pe": 37.708,
@@ -298,8 +298,8 @@
    "sector": "Information Technology",
    "health": "strong",
    "scores": {
-    "pe_vs_ind": 2.13,
-    "peg_vs_ind": 12.3,
+    "pe_vs_ind": 2.31,
+    "peg_vs_ind": 10.86,
     "roe_vs_ind": 4.59
    },
    "benchmark": {
@@ -311,13 +311,13 @@
   },
   {
    "anon": "CAND-19",
-   "ticker": "MU",
+   "ticker": "WDC",
    "sector": "Information Technology",
    "health": "strong",
    "scores": {
-    "pe_vs_ind": 3.97,
-    "peg_vs_ind": 11.53,
-    "roe_vs_ind": 3.45
+    "pe_vs_ind": 3.56,
+    "peg_vs_ind": 8.39,
+    "roe_vs_ind": 5.07
    },
    "benchmark": {
     "forward_pe": 37.708,
@@ -328,30 +328,30 @@
   },
   {
    "anon": "CAND-20",
-   "ticker": "MCHP",
-   "sector": "Information Technology",
-   "health": "inline",
+   "ticker": "APA",
+   "sector": "Energy",
+   "health": "strong",
    "scores": {
-    "pe_vs_ind": 0.82,
-    "peg_vs_ind": 10.86,
-    "roe_vs_ind": 0.49
+    "pe_vs_ind": 2.68,
+    "peg_vs_ind": 15.74,
+    "roe_vs_ind": 2.93
    },
    "benchmark": {
-    "forward_pe": 37.708,
-    "peg": 1.846,
-    "roe": 0.256,
-    "net_margin": 0.197
+    "forward_pe": 20.362,
+    "peg": 3.621,
+    "roe": 0.114,
+    "net_margin": 0.099
    }
   },
   {
    "anon": "CAND-21",
-   "ticker": "CVS",
+   "ticker": "PODD",
    "sector": "Health Care",
    "health": "strong",
    "scores": {
-    "pe_vs_ind": 5.14,
-    "peg_vs_ind": 8.43,
-    "roe_vs_ind": 0.88
+    "pe_vs_ind": 2.12,
+    "peg_vs_ind": 6.96,
+    "roe_vs_ind": 1.77
    },
    "benchmark": {
     "forward_pe": 47.801,
@@ -362,63 +362,12 @@
   },
   {
    "anon": "CAND-22",
-   "ticker": "FIS",
-   "sector": "Financials",
-   "health": "strong",
-   "scores": {
-    "pe_vs_ind": 3.21,
-    "peg_vs_ind": 4.92,
-    "roe_vs_ind": 1.59
-   },
-   "benchmark": {
-    "forward_pe": 12.825,
-    "peg": 0.935,
-    "roe": 0.145,
-    "net_margin": 0.255
-   }
-  },
-  {
-   "anon": "CAND-23",
-   "ticker": "LUV",
-   "sector": "Industrials",
-   "health": "strong",
-   "scores": {
-    "pe_vs_ind": 1.25,
-    "peg_vs_ind": 8.44,
-    "roe_vs_ind": 0.76
-   },
-   "benchmark": {
-    "forward_pe": 27.652,
-    "peg": 1.688,
-    "roe": 0.184,
-    "net_margin": 0.074
-   }
-  },
-  {
-   "anon": "CAND-24",
-   "ticker": "DAL",
-   "sector": "Industrials",
-   "health": "strong",
-   "scores": {
-    "pe_vs_ind": 1.65,
-    "peg_vs_ind": 8.04,
-    "roe_vs_ind": 0.86
-   },
-   "benchmark": {
-    "forward_pe": 27.652,
-    "peg": 1.688,
-    "roe": 0.184,
-    "net_margin": 0.074
-   }
-  },
-  {
-   "anon": "CAND-25",
    "ticker": "FSLR",
    "sector": "Information Technology",
    "health": "strong",
    "scores": {
     "pe_vs_ind": 4.44,
-    "peg_vs_ind": 7.38,
+    "peg_vs_ind": 7.1,
     "roe_vs_ind": 0.73
    },
    "benchmark": {
@@ -429,14 +378,65 @@
    }
   },
   {
-   "anon": "CAND-26",
-   "ticker": "STX",
-   "sector": "Information Technology",
+   "anon": "CAND-23",
+   "ticker": "RCL",
+   "sector": "Consumer Discretionary",
    "health": "strong",
    "scores": {
-    "pe_vs_ind": 1.38,
-    "peg_vs_ind": 7.1,
-    "roe_vs_ind": 10.14
+    "pe_vs_ind": 1.52,
+    "peg_vs_ind": 16.89,
+    "roe_vs_ind": 1.99
+   },
+   "benchmark": {
+    "forward_pe": 28.968,
+    "peg": 4.391,
+    "roe": 0.208,
+    "net_margin": 0.062
+   }
+  },
+  {
+   "anon": "CAND-24",
+   "ticker": "XOM",
+   "sector": "Energy",
+   "health": "strong",
+   "scores": {
+    "pe_vs_ind": 1.24,
+    "peg_vs_ind": 12.07,
+    "roe_vs_ind": 1.36
+   },
+   "benchmark": {
+    "forward_pe": 20.362,
+    "peg": 3.621,
+    "roe": 0.114,
+    "net_margin": 0.099
+   }
+  },
+  {
+   "anon": "CAND-25",
+   "ticker": "EXPE",
+   "sector": "Consumer Discretionary",
+   "health": "strong",
+   "scores": {
+    "pe_vs_ind": 2.03,
+    "peg_vs_ind": 14.16,
+    "roe_vs_ind": 3.7
+   },
+   "benchmark": {
+    "forward_pe": 28.968,
+    "peg": 4.391,
+    "roe": 0.208,
+    "net_margin": 0.062
+   }
+  },
+  {
+   "anon": "CAND-26",
+   "ticker": "WDAY",
+   "sector": "Information Technology",
+   "health": "inline",
+   "scores": {
+    "pe_vs_ind": 1.04,
+    "peg_vs_ind": 5.95,
+    "roe_vs_ind": 0.64
    },
    "benchmark": {
     "forward_pe": 37.708,
@@ -447,19 +447,19 @@
   },
   {
    "anon": "CAND-27",
-   "ticker": "AVGO",
-   "sector": "Information Technology",
+   "ticker": "PSX",
+   "sector": "Energy",
    "health": "strong",
    "scores": {
-    "pe_vs_ind": 0.94,
-    "peg_vs_ind": 6.15,
-    "roe_vs_ind": 1.73
+    "pe_vs_ind": 2.64,
+    "peg_vs_ind": 11.32,
+    "roe_vs_ind": 3.5
    },
    "benchmark": {
-    "forward_pe": 37.708,
-    "peg": 1.846,
-    "roe": 0.256,
-    "net_margin": 0.197
+    "forward_pe": 20.362,
+    "peg": 3.621,
+    "roe": 0.114,
+    "net_margin": 0.099
    }
   },
   {
@@ -469,7 +469,7 @@
    "health": "strong",
    "scores": {
     "pe_vs_ind": 1.11,
-    "peg_vs_ind": 5.28,
+    "peg_vs_ind": 4.44,
     "roe_vs_ind": 3.19
    },
    "benchmark": {
@@ -481,86 +481,105 @@
   },
   {
    "anon": "CAND-29",
-   "ticker": "TER",
-   "sector": "Information Technology",
+   "ticker": "EOG",
+   "sector": "Energy",
    "health": "strong",
    "scores": {
-    "pe_vs_ind": 1.41,
-    "peg_vs_ind": 5.43,
-    "roe_vs_ind": 1.67
+    "pe_vs_ind": 2.08,
+    "peg_vs_ind": 9.28,
+    "roe_vs_ind": 2.27
    },
    "benchmark": {
-    "forward_pe": 37.708,
-    "peg": 1.846,
-    "roe": 0.256,
-    "net_margin": 0.197
+    "forward_pe": 20.362,
+    "peg": 3.621,
+    "roe": 0.114,
+    "net_margin": 0.099
    }
   },
   {
    "anon": "CAND-30",
-   "ticker": "WDC",
-   "sector": "Information Technology",
+   "ticker": "NEM",
+   "sector": "Materials",
    "health": "strong",
    "scores": {
-    "pe_vs_ind": 3.59,
-    "peg_vs_ind": 4.99,
-    "roe_vs_ind": 5.07
+    "pe_vs_ind": 1.94,
+    "peg_vs_ind": 3.79,
+    "roe_vs_ind": 2.65
    },
    "benchmark": {
-    "forward_pe": 37.708,
-    "peg": 1.846,
-    "roe": 0.256,
-    "net_margin": 0.197
+    "forward_pe": 23.648,
+    "peg": 1.553,
+    "roe": 0.103,
+    "net_margin": 0.063
    }
   }
  ],
  "sector_concentration": [
   {
    "sector": "Information Technology",
-   "count": 14,
+   "count": 8,
    "tickers": [
-    "ADBE",
-    "KLAC",
-    "TEL",
-    "MSFT",
+    "ROP",
     "FTNT",
-    "ON",
-    "NVDA",
+    "SMCI",
     "MU",
-    "MCHP",
+    "NVDA",
+    "WDC",
     "FSLR",
-    "STX",
-    "AVGO",
-    "TER",
-    "WDC"
+    "WDAY"
    ]
   },
   {
    "sector": "Industrials",
-   "count": 7,
+   "count": 6,
    "tickers": [
     "EME",
-    "DOV",
-    "TT",
     "WAB",
-    "LUV",
-    "DAL",
+    "TT",
+    "RTX",
+    "GEV",
     "FIX"
    ]
   },
   {
-   "sector": "Health Care",
-   "count": 5,
+   "sector": "Energy",
+   "count": 6,
    "tickers": [
-    "VEEV",
-    "REGN",
-    "RMD",
+    "EXE",
+    "OXY",
+    "APA",
+    "XOM",
+    "PSX",
+    "EOG"
+   ]
+  },
+  {
+   "sector": "Health Care",
+   "count": 3,
+   "tickers": [
     "AZN",
-    "CVS"
+    "RMD",
+    "PODD"
+   ]
+  },
+  {
+   "sector": "Consumer Discretionary",
+   "count": 3,
+   "tickers": [
+    "ULTA",
+    "RCL",
+    "EXPE"
    ]
   }
  ],
  "sector_benchmarks": {
+  "Materials": {
+   "forward_pe": 23.648,
+   "peg": 1.553,
+   "roe": 0.103,
+   "net_margin": 0.063,
+   "n_firms": 186
+  },
   "Industrials": {
    "forward_pe": 27.652,
    "peg": 1.688,
@@ -568,12 +587,12 @@
    "net_margin": 0.074,
    "n_firms": 436
   },
-  "Materials": {
-   "forward_pe": 23.648,
-   "peg": 1.553,
-   "roe": 0.103,
-   "net_margin": 0.063,
-   "n_firms": 186
+  "Health Care": {
+   "forward_pe": 47.801,
+   "peg": 1.602,
+   "roe": 0.163,
+   "net_margin": 0.108,
+   "n_firms": 1178
   },
   "Information Technology": {
    "forward_pe": 37.708,
@@ -589,12 +608,19 @@
    "net_margin": 0.067,
    "n_firms": 212
   },
-  "Health Care": {
-   "forward_pe": 47.801,
-   "peg": 1.602,
-   "roe": 0.163,
-   "net_margin": 0.108,
-   "n_firms": 1178
+  "Consumer Discretionary": {
+   "forward_pe": 28.968,
+   "peg": 4.391,
+   "roe": 0.208,
+   "net_margin": 0.062,
+   "n_firms": 361
+  },
+  "Energy": {
+   "forward_pe": 20.362,
+   "peg": 3.621,
+   "roe": 0.114,
+   "net_margin": 0.099,
+   "n_firms": 266
   },
   "Financials": {
    "forward_pe": 12.825,
